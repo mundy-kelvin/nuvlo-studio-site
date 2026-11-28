@@ -38,16 +38,16 @@
   <div class="wrap">
     <div class="narrow">
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: November 14, 2026</p>
+      <p class="meta">Last updated: November 17, 2026</p>
 
       <p>This policy explains what information Nuvlo Studio LLC ("Nuvlo Studio", "we", "us") handles when you use the PunchedOut mobile app ("PunchedOut" or "the app") and this website, and what choices you have.</p>
 
       <h2>At a glance</h2>
       <div class="glance">
         <ul>
-          <li>PunchedOut turns a photo of your handwritten timesheet notes into an editable task list, then prepares an email in your mail app for you to send.</li>
+          <li>PunchedOut turns a photo of your handwritten timesheet notes, or your spoken notes, into an editable task list, then prepares an email in your mail app for you to send.</li>
           <li>We do not sell your information, show ads, or use analytics or advertising trackers in the app.</li>
-          <li>Your timesheet photo is used only to complete the request you make. Our servers do not save it. Your timesheet emails are sent from your own mail app, not through our servers.</li>
+          <li>Your timesheet photo, or the text of your spoken notes, is used only to complete the request you make. Our servers do not save it. Your voice recording never leaves your phone. Your timesheet emails are sent from your own mail app, not through our servers.</li>
           <li>Your settings and timesheet history are stored on your device. You can delete them in the app at any time.</li>
         </ul>
       </div>
@@ -57,6 +57,11 @@
       <div class="item">
         <h3>Timesheet photos</h3>
         <p>When you photograph your notes or choose a picture from your library, the app sends it over an encrypted connection to our server. Our server passes it to Anthropic, which provides the Claude AI service, to read the handwriting and return a list of tasks, hours, and days. We do not save the photo on our servers. In the app, the photo is held in memory only while you review the results.</p>
+      </div>
+
+      <div class="item">
+        <h3>Spoken notes</h3>
+        <p>When you use "Speak your tasks", your phone's built-in speech recognition turns what you say into text on the device itself. The audio recording is not sent to us, to Anthropic, or to any other server, and it is not saved. You can review and edit the text first. When you choose to make tasks, the app sends that text, and the name of the current weekday, over an encrypted connection to our server, which passes it to Anthropic to sort into tasks, hours, and days. We do not save the text on our servers.</p>
       </div>
 
       <div class="item">
@@ -87,7 +92,7 @@
       <h2>Who we share it with</h2>
       <p>We use a small number of service providers to run PunchedOut:</p>
       <ul>
-        <li><strong>Anthropic</strong> reads timesheet photos to extract tasks. It handles that data under its own terms and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
+        <li><strong>Anthropic</strong> reads timesheet photos and the text of spoken notes to extract tasks. It handles that data under its own terms and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
         <li><strong>Apple and Google</strong> process your subscription purchase through the App Store or Google Play, under their own privacy policies.</li>
         <li><strong>Supabase</strong> hosts the database we use to confirm subscription status.</li>
         <li><strong>Cloud hosting providers</strong> run our server.</li>
@@ -99,11 +104,11 @@
       <p>In Settings you can choose "Clear the Ledger" to delete your history and clear your saved settings. Uninstalling the app also removes this data. Emails you have already sent remain in your mail account and in the recipient's mailbox, and we cannot delete them.</p>
 
       <h2>Device permissions</h2>
-      <p>The app asks for camera access so you can photograph your timesheet notes, and for photo library access so you can choose an existing picture. It does not use your location, your contacts, or your microphone.</p>
+      <p>The app asks for camera access so you can photograph your timesheet notes, and for photo library access so you can choose an existing picture. If you use "Speak your tasks", it also asks for microphone and speech recognition access, which are used only while you are recording and only to turn your speech into text on your device. It does not use your location or your contacts.</p>
 
       <h2>How long we keep information</h2>
       <ul>
-        <li><strong>Photos:</strong> not kept on our servers once your request finishes.</li>
+        <li><strong>Photos and spoken-note text:</strong> not kept on our servers once your request finishes. Voice recordings are never sent to our servers.</li>
         <li><strong>Subscription status records:</strong> for as long as needed to confirm your access.</li>
         <li><strong>Messages to us:</strong> for as long as needed to help you and to meet legal obligations.</li>
         <li><strong>Provider logs:</strong> according to each provider's normal schedule.</li>
