@@ -38,17 +38,17 @@
   <div class="wrap">
     <div class="narrow">
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: November 14, 2026</p>
+      <p class="meta">Last updated: November 28, 2026</p>
 
       <p>This policy explains what information Nuvlo Studio LLC ("Nuvlo Studio", "we", "us") handles when you use the PunchedOut mobile app ("PunchedOut" or "the app") and this website, and what choices you have.</p>
 
       <h2>At a glance</h2>
       <div class="glance">
         <ul>
-          <li>PunchedOut turns a photo of your handwritten timesheet notes into an editable task list, then prepares an email in your mail app for you to send.</li>
+          <li>PunchedOut turns a photo of your handwritten timesheet notes, or your spoken notes, into an editable task list, then prepares an email in your mail app for you to send.</li>
           <li>We do not sell your information, show ads, or use analytics or advertising trackers in the app.</li>
-          <li>Your timesheet photo is used only to complete the request you make. Our servers do not save it. Your timesheet emails are sent from your own mail app, not through our servers.</li>
-          <li>Your settings and timesheet history are stored on your device. You can delete them in the app at any time.</li>
+          <li>Your timesheet photo, or the text of your spoken notes, is used only to complete the request you make. Our servers do not save it. Your voice recording never leaves your phone. Your timesheet emails are sent from your own mail app, not through our servers.</li>
+          <li>The clients you add, your settings, and your timesheet history are stored on your device. You can delete them in the app at any time.</li>
         </ul>
       </div>
 
@@ -60,18 +60,23 @@
       </div>
 
       <div class="item">
+        <h3>Spoken notes</h3>
+        <p>When you use "Speak your tasks", your phone's built-in speech recognition turns what you say into text on the device itself. The audio recording is not sent to us, to Anthropic, or to any other server, and it is not saved. You can review and edit the text first. When you choose to make tasks, the app sends that text, and the name of the current weekday, over an encrypted connection to our server, which passes it to Anthropic to sort into tasks, hours, and days. We do not save the text on our servers.</p>
+      </div>
+
+      <div class="item">
         <h3>Tasks and timesheet content</h3>
         <p>The task descriptions, hours, days, notes, and week that you review and edit. After you send a timesheet, a record of it is saved in the history on your device, which keeps up to 200 entries.</p>
       </div>
 
       <div class="item">
         <h3>Email details</h3>
-        <p>When you are ready to send a timesheet, the app opens your device's mail app with the recipient, subject, signature, and timesheet already filled in. You review the message and send it yourself from your own account. The message does not pass through our servers, and we do not receive your email address, the recipient's address, your signature, or the message.</p>
+        <p>When you are ready to send a timesheet, the app opens your device's mail app addressed to the client you pick, with the subject, signature, and timesheet already filled in. You review the message and send it yourself from your own account. The message does not pass through our servers, and we do not receive your email address, your clients' names or addresses, your signature, or the message.</p>
       </div>
 
       <div class="item">
         <h3>Subscription and access</h3>
-        <p>Subscriptions are bought and billed through the Apple App Store or Google Play, and we do not see your payment details. When you use a feature that requires a subscription, the app sends proof of your purchase so our server can confirm that your subscription is active.</p>
+        <p>Subscriptions are bought and billed through the Apple App Store or Google Play, and we do not see your payment details. We use RevenueCat to manage subscriptions. RevenueCat gives the app a random, anonymous ID, which does not contain your name, email address, or Apple ID. When you use a feature that requires a subscription, the app sends that ID with the request, and our server asks RevenueCat whether your subscription is active. Our server keeps the answer in memory for up to 60 seconds and does not store it or the ID.</p>
       </div>
 
       <div class="item">
@@ -87,24 +92,24 @@
       <h2>Who we share it with</h2>
       <p>We use a small number of service providers to run PunchedOut:</p>
       <ul>
-        <li><strong>Anthropic</strong> reads timesheet photos to extract tasks. It handles that data under its own terms and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
+        <li><strong>Anthropic</strong> reads timesheet photos and the text of spoken notes to extract tasks. It handles that data under its own terms and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
         <li><strong>Apple and Google</strong> process your subscription purchase through the App Store or Google Play, under their own privacy policies.</li>
-        <li><strong>Supabase</strong> hosts the database we use to confirm subscription status.</li>
+        <li><strong>RevenueCat</strong> manages subscriptions for us. It receives your purchase and renewal records from the App Store or Google Play, the anonymous ID described above, and basic technical details from the app, such as the app version and your store country. It handles that data under its own <a href="https://www.revenuecat.com/privacy" rel="noopener">privacy policy</a>.</li>
         <li><strong>Cloud hosting providers</strong> run our server.</li>
       </ul>
       <p>We do not sell your personal information or share it for advertising. We may disclose information if the law requires it or to protect the rights, safety, and security of our users and our service.</p>
 
       <h2>What stays on your device</h2>
-      <p>Your recipient address, signature, and other settings, along with your timesheet history, are stored on your device in the app's local storage.</p>
-      <p>In Settings you can choose "Clear the Ledger" to delete your history and clear your saved settings. Uninstalling the app also removes this data. Emails you have already sent remain in your mail account and in the recipient's mailbox, and we cannot delete them.</p>
+      <p>The clients you add (a name, if you give one, and an email address), your signature, and other settings, along with your timesheet history and which client each timesheet went to, are stored on your device in the app's local storage.</p>
+      <p>In Settings you can choose "Clear the Ledger" to delete your timesheet history, and "Reset Settings" to delete your clients and signature. Uninstalling the app also removes this data. Emails you have already sent remain in your mail account and in the recipient's mailbox, and we cannot delete them.</p>
 
       <h2>Device permissions</h2>
-      <p>The app asks for camera access so you can photograph your timesheet notes, and for photo library access so you can choose an existing picture. It does not use your location, your contacts, or your microphone.</p>
+      <p>The app asks for camera access so you can photograph your timesheet notes, and for photo library access so you can choose an existing picture. If you use "Speak your tasks", it also asks for microphone and speech recognition access, which are used only while you are recording and only to turn your speech into text on your device. It does not use your location or your contacts.</p>
 
       <h2>How long we keep information</h2>
       <ul>
-        <li><strong>Photos:</strong> not kept on our servers once your request finishes.</li>
-        <li><strong>Subscription status records:</strong> for as long as needed to confirm your access.</li>
+        <li><strong>Photos and spoken-note text:</strong> not kept on our servers once your request finishes. Voice recordings are never sent to our servers.</li>
+        <li><strong>Subscription checks:</strong> our server keeps the result in memory for up to 60 seconds and does not store it. RevenueCat keeps purchase records under its own policy.</li>
         <li><strong>Messages to us:</strong> for as long as needed to help you and to meet legal obligations.</li>
         <li><strong>Provider logs:</strong> according to each provider's normal schedule.</li>
       </ul>
