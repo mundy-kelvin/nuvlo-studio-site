@@ -76,7 +76,7 @@
 
       <div class="item">
         <h3>Subscription and access</h3>
-        <p>Subscriptions are bought and billed through the Apple App Store or Google Play, and we do not see your payment details. When you use a feature that requires a subscription, the app sends proof of your purchase so our server can confirm that your subscription is active.</p>
+        <p>Subscriptions are bought and billed through the Apple App Store or Google Play, and we do not see your payment details. We use RevenueCat to manage subscriptions. RevenueCat gives the app a random, anonymous ID, which does not contain your name, email address, or Apple ID. When you use a feature that requires a subscription, the app sends that ID with the request, and our server asks RevenueCat whether your subscription is active. Our server keeps the answer in memory for up to 60 seconds and does not store it or the ID.</p>
       </div>
 
       <div class="item">
@@ -94,7 +94,7 @@
       <ul>
         <li><strong>Anthropic</strong> reads timesheet photos and the text of spoken notes to extract tasks. It handles that data under its own terms and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
         <li><strong>Apple and Google</strong> process your subscription purchase through the App Store or Google Play, under their own privacy policies.</li>
-        <li><strong>Supabase</strong> hosts the database we use to confirm subscription status.</li>
+        <li><strong>RevenueCat</strong> manages subscriptions for us. It receives your purchase and renewal records from the App Store or Google Play, the anonymous ID described above, and basic technical details from the app, such as the app version and your store country. It handles that data under its own <a href="https://www.revenuecat.com/privacy" rel="noopener">privacy policy</a>.</li>
         <li><strong>Cloud hosting providers</strong> run our server.</li>
       </ul>
       <p>We do not sell your personal information or share it for advertising. We may disclose information if the law requires it or to protect the rights, safety, and security of our users and our service.</p>
@@ -109,7 +109,7 @@
       <h2>How long we keep information</h2>
       <ul>
         <li><strong>Photos and spoken-note text:</strong> not kept on our servers once your request finishes. Voice recordings are never sent to our servers.</li>
-        <li><strong>Subscription status records:</strong> for as long as needed to confirm your access.</li>
+        <li><strong>Subscription checks:</strong> our server keeps the result in memory for up to 60 seconds and does not store it. RevenueCat keeps purchase records under its own policy.</li>
         <li><strong>Messages to us:</strong> for as long as needed to help you and to meet legal obligations.</li>
         <li><strong>Provider logs:</strong> according to each provider's normal schedule.</li>
       </ul>
